@@ -2174,6 +2174,15 @@
     transform: translateX(3px) rotate(9deg) scale(0.88, 1.12);
   }
 }
+@keyframes flicker-gentle {
+  0%,
+  100% {
+    opacity: 0.88;
+  }
+  50% {
+    opacity: 1;
+  }
+}
 @keyframes confetti {
   0% {
     opacity: 1;
@@ -2581,6 +2590,11 @@
   .birthday-date::before {
     animation-name: calendar-heart-soft-pulse !important;
     animation-duration: 2s !important;
+    animation-iteration-count: infinite !important;
+  }
+  .flame {
+    animation-name: flicker-gentle !important;
+    animation-duration: 1.8s !important;
     animation-iteration-count: infinite !important;
   }
   .bottle-wrap.shaking {

@@ -986,7 +986,7 @@ function Cake({ blown, onBlow }: { blown: boolean; onBlow: () => void }) {
           ))}
         </div>
         <div className="candles" aria-hidden="true">
-          {["2", "3"].map((digit) => (
+          {["2", "2"].map((digit) => (
             <div className="number-candle" key={digit}>
               {digit}
               <span className="flame" />
