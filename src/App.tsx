@@ -917,7 +917,11 @@ function Letter() {
                 <i />
               </div>
               <div className="portrait-circle">
-                <PhotoPlaceholder label="add her cutest childhood photo" />
+                <img
+                  className="birthday-portrait-image"
+                  src="/bebe.png"
+                  alt="Her childhood photo"
+                />
               </div>
               <div className="party-hat">
                 <span>✿</span>
