@@ -255,6 +255,15 @@
     transform: translate(-50%, -50%) rotate(5deg) scale(1.1);
   }
 }
+@keyframes calendar-heart-soft-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.78;
+  }
+}
 .birthday-hint {
   margin-top: 17px;
   text-align: center;
@@ -2569,6 +2578,11 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .birthday-date::before {
+    animation-name: calendar-heart-soft-pulse !important;
+    animation-duration: 2s !important;
+    animation-iteration-count: infinite !important;
+  }
   .bottle-wrap.shaking {
     animation-duration: 0.8s !important;
     animation-iteration-count: 1 !important;
