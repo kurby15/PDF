@@ -1,0 +1,10 @@
+{
+  "description": "A romantic interactive birthday experience for a loved one, featuring a December calendar, shared memories, heartfelt notes, a letter, and a wish-making celebration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
